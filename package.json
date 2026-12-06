@@ -1,0 +1,67 @@
+{
+  "name": "@local/dsh-douyin-toolkit",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 插件：抖音素材批量下载（无水印/最高画质/断点续传）+ 去重引擎（暗水印抑制/三档预设）+ 侧栏面板",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "vendor/README.md"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.2.2-rc.0 <0.3.0"
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js && for f in lib/*.js lib/engine/*.cjs; do node --check \"$f\"; done"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "monsterjakey",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monsterjakey/dsh-douyin-toolkit.git"
+  },
+  "homepage": "https://github.com/monsterjakey/dsh-douyin-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/monsterjakey/dsh-douyin-toolkit/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "douyin",
+    "video",
+    "dedupe",
+    "ffmpeg"
+  ]
+}

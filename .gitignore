@@ -1,0 +1,13 @@
+node_modules/
+*.tgz
+.DS_Store
+*.log
+
+# 本地开发用的 ffmpeg 二进制，不进入仓库（体积大且涉及第三方许可证）
+vendor/ffmpeg
+vendor/ffprobe
+
+# 运行时数据
+.chrome-profile/
+profiles/
+*.part

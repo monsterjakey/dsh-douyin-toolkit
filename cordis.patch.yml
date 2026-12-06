@@ -1,0 +1,19 @@
+# dsh-douyin-toolkit bundle patch
+# 只插入一个 Host 插件；工具由 index.js 注册。
+- insert:
+    - id: douyin-toolkit
+      name: '@local/dsh-douyin-toolkit'
+      config:
+        # 留空 = 自动探测（vendor/ffmpeg → 环境变量 FFMPEG → PATH）
+        ffmpegPath: ''
+        # 留空 = 自动探测（Google Chrome / Chromium / Edge / Brave）
+        chromePath: ''
+        headless: true
+        # 本机 DSH 沙箱下 Chrome 自带 sandbox 起不来，默认关闭；如能正常启动可改 false
+        noSandbox: true
+        # 默认下载目录；留空 = ~/Downloads/抖音素材
+        outputDir: ''
+        profileDir: ''
+        browserTimeoutSec: 35
+        # 默认并发下载条数（1-5）
+        concurrency: 3

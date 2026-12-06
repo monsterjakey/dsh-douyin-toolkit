@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Douyin material toolkit",
+    "description": "Batch-download Douyin videos at the highest available quality without watermarks, and run the deduplication engine (invisible-watermark suppression plus three presets) on local videos.",
+    "detail": "docs/DETAIL.md"
+  }
+}
