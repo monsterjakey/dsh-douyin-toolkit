@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-douyin-toolkit",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "DSH 插件：抖音素材批量下载（无水印/最高画质/断点续传）+ 去重引擎（暗水印抑制/三档预设）+ 侧栏面板",
@@ -46,7 +46,7 @@
   "scripts": {
     "check": "node --check index.js && for f in lib/*.js lib/engine/*.cjs; do node --check \"$f\"; done"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "author": "monsterjakey",
   "repository": {
     "type": "git",

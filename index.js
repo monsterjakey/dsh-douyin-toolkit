@@ -26,7 +26,7 @@ export async function apply(ctx, config = {}) {
 
   const center = new TaskCenter({ config, browser, logger: ctx.logger })
   const statusProvider = () => ({
-    version: '0.3.0',
+    version: '0.3.1',
     ffmpeg: ffmpegStatus(),
     chrome: { available: browser.available, path: browser.chromePath, headless: browser.headless },
     presets: PRESETS,
@@ -52,6 +52,6 @@ export async function apply(ctx, config = {}) {
   )
 
   ctx.logger?.info?.(
-    `[douyin-toolkit] ready · v0.3.0 · chrome=${browser.available ? browser.chromePath : '未找到'} · headless=${browser.headless} · concurrency=${center.defaultConcurrency}`,
+    `[douyin-toolkit] ready · v0.3.1 · chrome=${browser.available ? browser.chromePath : '未找到'} · headless=${browser.headless} · concurrency=${center.defaultConcurrency}`,
   )
 }

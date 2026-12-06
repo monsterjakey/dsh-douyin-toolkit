@@ -40,8 +40,8 @@
 
 ### 方式一：Release 压缩包（推荐）
 
-1. 下载 Release 中的 `dsh-douyin-toolkit-0.3.0.tgz`；
-2. 解压：`tar -xzf dsh-douyin-toolkit-0.3.0.tgz`，得到 `package/` 目录；
+1. 下载 Release 中的 `dsh-douyin-toolkit-0.3.1.tgz`；
+2. 解压：`tar -xzf dsh-douyin-toolkit-0.3.1.tgz`，得到 `package/` 目录；
 3. 打开 DSH → **Plugins** → **Add plugin**，选择 `package/` 目录；
 4. 启用后刷新页面，侧栏出现「抖音素材工具箱」，对话里也会出现三个工具。
 
@@ -103,4 +103,6 @@ docs/DETAIL.md        设计与限制说明
 
 ## License
 
-见 [LICENSE](LICENSE)：个人学习研究使用；未经许可不得商用或二次分发。ffmpeg 为外部依赖，遵循其自身许可证。
+[MIT License](LICENSE) © 2026 monsterjakey。可自由使用、修改、分发，保留版权与许可声明即可。
+
+ffmpeg 等外部依赖遵循其自身许可证（常见构建为 GPL/LGPL），本仓库不包含这些二进制。
